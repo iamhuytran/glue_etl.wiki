@@ -25,14 +25,14 @@ spark = glueContext.spark_session
 job = Job(glueContext)
 job.init(args["JOB_NAME"], args)
 
-# Script generated for node AWS Glue Data Catalog
+## Script generated for node AWS Glue Data Catalog
 AWSGlueDataCatalog_node1709107214924 = glueContext.create_dynamic_frame.from_catalog(
     database="annual_reports_practice",
     table_name="annual_reports",
     transformation_ctx="AWSGlueDataCatalog_node1709107214924",
 )
 
-# Script generated for node Change Schema
+## Script generated for node Change Schema
 ChangeSchema_node1709107250066 = ApplyMapping.apply(
     frame=AWSGlueDataCatalog_node1709107214924,
     mappings=[
@@ -56,7 +56,7 @@ ChangeSchema_node1709107250066 = ApplyMapping.apply(
     transformation_ctx="ChangeSchema_node1709107250066",
 )
 
-# Script generated for node Amazon S3
+## Script generated for node Amazon S3
 AmazonS3_node1709107342754 = glueContext.write_dynamic_frame.from_options(
     frame=ChangeSchema_node1709107250066,
     connection_type="s3",

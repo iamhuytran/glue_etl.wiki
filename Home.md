@@ -9,6 +9,8 @@
 
 **Either use the visual ETL or write a script for the Glue job to perform the necessary mappings:**
 ![image](https://github.com/iamhuytran/glue_etl/assets/102829980/bd83e52c-f566-4e5b-96d1-7e6279cc6cd8)
+
+
 import sys
 from awsglue.transforms import *
 from awsglue.utils import getResolvedOptions

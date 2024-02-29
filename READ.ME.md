@@ -1,10 +1,10 @@
 
 **The purpose of this project is to migrate files between S3 buckets. We accomplished this with Crawler and Glue.**
 
-**Uploading the file to an S3 bucket in CSV format:**
+**Uploading the table to an S3 bucket:**
 ![image](https://github.com/iamhuytran/glue_etl/assets/102829980/e99de5c5-807a-4ad4-8d9c-2ce312d8d9ab)
 
-**Creating a Crawler for the CSV file in order to make a table in a Glue database:**
+**Making a Crawler to create a table in the Glue database:**
 ![image](https://github.com/iamhuytran/glue_etl/assets/102829980/e4a48e05-1995-4cf0-98e8-435a8c48a50e)
 
 **Either use the visual ETL or write a script for the Glue job to perform the necessary mappings:**
@@ -72,7 +72,7 @@ AmazonS3_node1709107342754 = glueContext.write_dynamic_frame.from_options(
 job.commit()
 
 
-Running the Glue job results in the transformed table in the designated S3 bucket:
+Running the Glue job results in the creation of the transformed table in the designated S3 bucket:
 ![image](https://github.com/iamhuytran/glue_etl/assets/102829980/66416def-2033-4842-86d0-6ee07956095d)
 
  
